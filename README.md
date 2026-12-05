@@ -240,6 +240,23 @@ The project involved a residential building with three basement levels and appro
 
 ---
 
+## Certificates
+
+Professional development courses completed through Coursera, offered by leading universities and aligned with my civil engineering background. Each certificate includes an online verification link.
+
+| Field | Course | Institution | Date |
+|---|---|---|---|
+| Construction Management | Construction Project Management | Columbia University | Nov 2026 |
+| Construction Management | Construction Scheduling | Columbia University | Dec 2026 |
+| Water Engineering | Sustainable Urban Water Systems | Politecnico di Milano | Dec 2026 |
+| Water Engineering | Water: an Essential Resource | Politecnico di Milano | Dec 2026 |
+| Transportation & Urban Infrastructure | Sustainable Regional Principles, Planning and Transportation | Johns Hopkins University | Dec 2026 |
+| Transportation & Urban Infrastructure | Smart Cities – Management of Smart Urban Infrastructures | EPFL | Dec 2026 |
+
+[View Certificates and Verification Links →](Certificates/)
+
+---
+
 ## Project Documentation
 
 Depending on the scope of each project, the corresponding project directory contains:
