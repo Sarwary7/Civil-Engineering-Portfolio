@@ -59,6 +59,7 @@ This portfolio presents selected academic projects and professional internship e
 | 04 | [Water Distribution Network](04-Water-Distribution/) | Team Academic Project (3 Members) | EPANET, Civil 3D, AutoCAD, Excel, Python |
 | 05 | [HEC-HMS Rainfall-Runoff Modeling](05-HEC-HMS/) | Individual Academic Project | HEC-HMS |
 | 06 | [Building Excavation Internship](06-Excavation-Training/) | Professional Internship – Site Supervision | Field Experience |
+| 07 | [Research Article: AI in Intelligent Transportation](07-Research-Article-AI-Transportation/) | Peer-Reviewed Journal Article (Sole Writer) | Literature Review |
 
 ---
 
@@ -239,6 +240,27 @@ The project involved a residential building with three basement levels and appro
 [View Full Internship Documentation →](06-Excavation-Training/)
 
 ---
+
+## Publications
+
+### Research Article – Artificial Intelligence in Intelligent Transportation
+
+**Title:** An Overview of Artificial Intelligence Technologies and Their Applications in The Intelligentization of Transportation  
+**Journal:** Civil and Project Journal, 2024, 6(8), 23–39  
+**Authors:** Homayoon Sarwary (first and corresponding author), Reza Amin, Ali Khodaii  
+**Published:** October 2024  
+**DOI:** [10.22034/cpj.2024.458017.1292](https://doi.org/10.22034/cpj.2024.458017.1292)
+
+A peer-reviewed review article, written by me as an undergraduate student, on the most active applications of artificial intelligence in the transportation industry. The article organizes Intelligent Transportation Systems (ITS) into four subsystems: traffic management, public transportation, safety management, and production and logistics.
+
+**Key Topics:**
+
+- Artificial intelligence technologies and their functions
+- Intelligent Transportation Systems (ITS) and their main functions
+- AI applications in traffic management, public transportation, safety management, and logistics
+- Challenges of adopting AI in the transportation industry
+
+[View Article Details and PDF →](07-Research-Article-AI-Transportation/)
 
 ## Certificates
 
