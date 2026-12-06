@@ -60,6 +60,7 @@ This portfolio presents selected academic projects and professional internship e
 | 05 | [HEC-HMS Rainfall-Runoff Modeling](05-HEC-HMS/) | Individual Academic Project | HEC-HMS |
 | 06 | [Building Excavation Internship](06-Excavation-Training/) | Professional Internship – Site Supervision | Field Experience |
 | 07 | [Research Article: AI in Intelligent Transportation](07-Research-Article-AI-Transportation/) | Peer-Reviewed Journal Article (Sole Writer) | Literature Review |
+| 08 | [Certificates](Certificates/) | Professional Development Courses (6 Certificates) | Coursera |
 
 ---
 
