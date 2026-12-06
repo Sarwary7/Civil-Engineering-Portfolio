@@ -38,7 +38,7 @@ I wrote this article myself as an undergraduate student at AUT, under the superv
 
 ## Files
 
-- [Full Article (PDF)](AI-in-Intelligent-Transportation-Article.pdf)
+- [Full Article (PDF)](AI-in-Intelligent-Transportation-Article.pdf.pdf)
 
 ## Citation
 
