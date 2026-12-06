@@ -35,6 +35,7 @@ This portfolio presents selected academic projects, professional internship expe
 | Geotechnical Engineering | Excavation supervision, temporary retaining systems, and ground stabilization awareness |
 | Construction Management | Site supervision, quantity takeoff, progress monitoring, safety awareness, and technical reporting |
 | Engineering Documentation | Technical reports, engineering drawings, calculations, and interpretation of simulation results |
+| Intelligent Transportation Systems | Review of AI applications in traffic management, public transportation, safety management, and logistics |
 
 ## Engineering Software
 
@@ -265,6 +266,8 @@ A peer-reviewed review article, written by me as an undergraduate student, on th
 
 [View Article Details and PDF →](07-Research-Article-AI-Transportation/)
 
+---
+
 ## Certificates
 
 Professional development courses completed through Coursera, offered by leading universities and aligned with my civil engineering background. Each certificate includes an online verification link.
@@ -310,6 +313,8 @@ The professional internship represents practical construction site experience an
 Academic designs and simulation results are presented for educational and portfolio demonstration purposes and are not intended as construction-ready engineering documents.
 
 Site photographs are subject to company permission and confidentiality requirements.
+
+The research article was written during my undergraduate studies at AUT and published in a peer-reviewed journal. The certificates were earned through online courses offered by universities on Coursera and do not confer academic credit or a degree.
 
 ---
 
