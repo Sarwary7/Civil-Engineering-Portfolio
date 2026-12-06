@@ -34,7 +34,7 @@ Public Transportation, Safety Management, Intelligent Transportation Systems, Tr
 
 ## My Role
 
-I am the first and corresponding author of this article, which I wrote as an undergraduate civil engineering student at Amirkabir University of Technology (AUT), Tehran, in collaboration with my co-authors.
+I wrote this article myself as an undergraduate student at AUT, under the supervision of the course teaching assistant (Reza Amin) and the course professor (Prof. Ali Khodaii), who are listed as co-authors.
 
 ## Files
 
