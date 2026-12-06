@@ -18,7 +18,9 @@ My academic projects involve reinforced concrete and steel structural design, ro
 
 My professional internship provided practical exposure to building excavation, temporary retaining systems, construction progress monitoring, site safety, and daily engineering reporting.
 
-This portfolio presents selected academic projects and professional internship experience, supported by technical reports, engineering calculations, software models, design outputs, drawings, and site photographs.
+I have also authored a peer-reviewed journal article on artificial intelligence applications in intelligent transportation systems, and completed professional development courses in construction management, water engineering, and urban infrastructure and transportation planning.
+
+This portfolio presents selected academic projects, professional internship experience, a published research article, and professional certificates, supported by technical reports, engineering calculations, software models, design outputs, drawings, and site photographs.
 
 ---
 
